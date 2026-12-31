@@ -44,11 +44,11 @@ int main() {
     sleep_ms(5000);
     printf("Hello\n");
 
-    fr = f_mount(&fs, "", 1);
-    if (fr != FR_OK) {
-      printf("Failed to mount SD card, error: %d\n", fr);
-      return 0;
-    }
+    // fr = f_mount(&fs, "", 1);
+    // if (fr != FR_OK) {
+    //   printf("Failed to mount SD card, error: %d\n", fr);
+    //   return 0;
+    // }
 
     printf("SD card mounted!");
 
@@ -61,11 +61,11 @@ int main() {
     printf("Init: OK\n");
 
     printf("Font: ...");
-    if(vector->set_font("/marker-high.af", 30)) {
-      printf("Font: OK\n");
-    } else {
-      printf("Font: Fail!\n");
-    }
+    // if(vector->set_font("/marker-high.af", 30)) {
+    //   printf("Font: OK\n");
+    // } else {
+    //   printf("Font: Fail!\n");
+    // }
 
     sleep_ms(1000);
 
@@ -78,8 +78,8 @@ int main() {
         display->set_pen(65535);
         display->rectangle({20, 20, 200, 200});
         display->set_pen(0);
-        vector->text("Hello World, how are you today?", 240, 240, &t);
-        display->text("Hello", {30, 30}, 240);
+        // vector->text("Hello World, how are you today?", 240, 240, &t);
+        // display->text("Hello", {30, 30}, 240);
         presto->update(display);
     }
 }

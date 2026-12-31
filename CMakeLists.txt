@@ -4,7 +4,7 @@ set(PICO_PLATFORM rp2350-arm-s)
 set(PICO_BOARD pimoroni_pico_plus2_rp2350)
 
 # Change your executable name to something creative!
-set(NAME presto-boilerplate) # <-- Name your project/executable here!
+set(NAME presto-one) # <-- Name your project/executable here!
 
 include(pimoroni_pico_import.cmake)
 include(pico_sdk_import.cmake)
